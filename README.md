@@ -1,5 +1,7 @@
 # DermaCheck AI
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://share.streamlit.io/deploy?repository=UmmeAiman614/DermaCheck-AI&branch=main&mainModule=app.py)
+
 **Educational dermatoscopic lesion classifier with uncertainty handling and
 validated language explanations.**
 
@@ -25,7 +27,7 @@ Islamabad.
 | LLM integration + strict validation + static fallback | **Implemented; static fallback verified for all 7 categories** |
 | Live LLM evaluation | **Pending** — no API credentials were available |
 | Automated tests | **91 passed, 1 skipped** on Python 3.13 / TensorFlow 2.22 CPU (the skipped test needs a trained model) |
-| Deployment | **Not performed** |
+| Deployment | **Code pushed to GitHub; Streamlit Cloud app not yet created** (needs the owner's Streamlit login — see [`docs/deployment.md`](docs/deployment.md)) |
 | User testing | **Not conducted** — blank protocol/template provided |
 
 Details and exact evidence are in [`DEVELOPMENT_STATUS.md`](DEVELOPMENT_STATUS.md).
