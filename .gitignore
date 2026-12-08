@@ -1,6 +1,4 @@
 # ---- Secrets ----
-.env
-.env.*
 !.env.example
 secrets.toml
 .streamlit/secrets.toml
@@ -53,3 +51,5 @@ logs/*.jsonl
 # ---- OS ----
 .DS_Store
 Thumbs.db
+config.bat
+node_modules

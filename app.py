@@ -9,6 +9,10 @@ trains, and never fabricates predictions when the model file is missing.
 
 from __future__ import annotations
 
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 import sys
 from pathlib import Path
 from typing import Optional, Tuple
